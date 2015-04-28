@@ -11,3 +11,12 @@ Knight Packer GUI Design Spec:
 ![](https://cloud.githubusercontent.com/assets/8631571/7375948/eb30d3e2-ed90-11e4-9e54-b22fded275e6.PNG)
 **Explanation Behind GUI:**
 I created the GUI as it is in Knight Packer to try to balance the amount of information that the user has to deal with. When they're looking at the left side of the screen all they have to take in is the pictures that have been selected (item 1 in the picture above) and the buttons that they can use (Item 2 in the picture above). Then on the right side of the screen all they have to take in is the pictures they are previewing (Items 3 and 4 in the picture above)
+
+#UML Class Diagram:
+![](https://cloud.githubusercontent.com/assets/8631571/7381238/43307244-edb6-11e4-85b3-f3d5add50026.png)
+
+#Data Structure:
+![](https://cloud.githubusercontent.com/assets/8631571/7381234/40145652-edb6-11e4-8b1d-3e365adfbaeb.png)
+
+#Data Algorithm:
+![](https://cloud.githubusercontent.com/assets/8631571/7381232/3c391d88-edb6-11e4-832e-6217d806bda1.png)
