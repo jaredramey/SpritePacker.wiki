@@ -1,11 +1,13 @@
 #How to Use Knight Packer:
-###1. Select you files
-###2. Hit "Preview Sprite Sheet" to create the sprite sheet and make sure it's correct
-###3. Once you're satisfied with the sprite sheet, hit "Create Sprite Sheet"
-###4. Create a new folder where you want to save the sheet
-###5. Name the Sprite sheet what you want and save
-###6. Another file browser will open that will be XML file save. Name it what you want and then Save
+1. Select you files
+2. Hit "Preview Sprite Sheet" to create the sprite sheet and make sure it's correct
+3. Once you're satisfied with the sprite sheet, hit "Create Sprite Sheet"
+4. Create a new folder where you want to save the sheet
+5. Name the Sprite sheet what you want and save
+6. Another file browser will open that will be XML file save. Name it what you want and then Save
 
 #Documentation:
 Knight Packer GUI Design Spec:
 ![](https://cloud.githubusercontent.com/assets/8631571/7375948/eb30d3e2-ed90-11e4-9e54-b22fded275e6.PNG)
+**Explanation Behind GUI:**
+I created the GUI as it is in Knight Packer to try to balance the amount of information that the user has to deal with. When they're looking at the left side of the screen all they have to take in is the pictures that have been selected (item 1 in the picture above) and the buttons that they can use (Item 2 in the picture above). Then on the right side of the screen all they have to take in is the pictures they are previewing (Items 3 and 4 in the picture above)
