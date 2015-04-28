@@ -1,1 +1,1 @@
-#_Written Developed and Updated by [Jared Ramey](jaredscode.me)_
+_Written Developed and Updated by [Jared Ramey](jaredscode.me)_
