@@ -22,10 +22,7 @@ I created the GUI as it is in Knight Packer to try to balance the amount of info
 ![](https://cloud.githubusercontent.com/assets/8631571/7381232/3c391d88-edb6-11e4-832e-6217d806bda1.png)
 
 ##Features to add in v2.0
--Delete Button (To remove images from image list)
-
--Ability to move sprites in sprite sheet
-
--Ability to Select multiple Files at once
-
+-Delete Button (To remove images from image list)  
+-Ability to move sprites in sprite sheet  
+-Ability to Select multiple Files at once  
 -Ability to choose final image type (.jpg/ .png/ ect.)
