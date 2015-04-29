@@ -3,4 +3,4 @@
 
 ###[Version 1](https://github.com/jaredramey/SpritePacker/wiki/Knight-Packer-v1.0)
 
-###[Version 2](https://github.com/jaredramey/SpritePacker/wiki/Version-2)
+###[Version 2](https://github.com/jaredramey/SpritePacker/wiki/Knight-Packer-v2.0)
