@@ -21,6 +21,10 @@ I created the GUI as it is in Knight Packer to try to balance the amount of info
 #Data Algorithm:
 ![](https://cloud.githubusercontent.com/assets/8631571/7381232/3c391d88-edb6-11e4-832e-6217d806bda1.png)
 
+#UI Testing:
+_Started: 4/29/15_  
+_Finished: N/A_
+
 ##Features to add in v2.0
 -Delete Button (To remove images from image list)  
 -Ability to move sprites in sprite sheet  
