@@ -1,4 +1,4 @@
-#This page is dedicated to instructions on how to use Knight Packer without fail.
+**_This page is dedicated to instructions on how to use Knight Packer without fail._**
 
 ##Step One:  
 Launch Knight Packer - You should see the program pop up and look something like this:  
