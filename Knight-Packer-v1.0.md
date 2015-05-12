@@ -23,7 +23,7 @@ I created the GUI as it is in Knight Packer to try to balance the amount of info
 
 #UI Testing:
 _Started: 4/29/15_  
-_Finished: N/A_
+_Finished: N/A_ **(Failed)**
 
 ##Features to add in v2.0
 -Delete Button (To remove images from image list)  
