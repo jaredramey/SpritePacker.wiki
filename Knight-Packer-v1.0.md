@@ -21,6 +21,12 @@ I created the GUI as it is in Knight Packer to try to balance the amount of info
 #Data Algorithm:
 ![](https://cloud.githubusercontent.com/assets/8631571/7381232/3c391d88-edb6-11e4-832e-6217d806bda1.png)
 
+#UML Documentation:  
+![](https://cloud.githubusercontent.com/assets/8631571/7601477/7933c164-f8cb-11e4-865d-8607f87a9d32.PNG)
+
+Explanation:  
+Once the XMl file has saved; all the data from the sheet will be saved here. Everything is a child of <sprites> so that they are easily accessible. Id's are to make it easy for animation off the sprite sheet so you can look through them with an int. Height and width are also in here to make the data of the sprite easy to access and use.
+
 #UI Testing:
 _Started: 4/29/15_  
 _Finished: N/A_ **(Failed)**
